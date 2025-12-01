@@ -33,4 +33,12 @@
 
     <color name="recording_time_elapsed_text">#FFFFFFFF</color>
     <color name="recording_time_remaining_text">#FFFF0033</color>
+
+    <!-- Modern UI palette -->
+    <color name="primary">#2F80ED</color>
+    <color name="primary_dark">#1C4CAA</color>
+    <color name="accent">#FFB74D</color>
+    <color name="background_login">#F5F7FB</color>
+    <color name="primary_text">#1A1C1E</color>
+    <color name="secondary_text">#5F6368</color>
   </resources>
